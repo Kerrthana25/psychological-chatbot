@@ -1,0 +1,12 @@
+Flask
+transformers
+torch       # or torch-cpu for CPU-only installs
+scikit-learn
+pandas
+joblib
+nltk
+openai      # for OpenAI client usage (optional)
+requests
+beautifulsoup4
+pytest
+gunicorn    # optional for production
